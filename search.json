@@ -4,7 +4,7 @@
     "href": "needs-input.html",
     "title": "Needs input",
     "section": "",
-    "text": "Fields still marked TBD in projects.yml, unknown statuses, or folders that no longer exist.\n\nRoad noise and bird vocal activity in a tropical dry forest: people\nVocal character displacement in southern capuchinos: people, next steps\nBird ID Quiz: next steps\nGenerating long-billed hermit songs: people\nCape parrot vocal dialects: people, next steps\nSqueakID (USV detection app): people\nLong-billed hermit song amplitude: next steps\nSpatial variation in Vervain Hummingbird song: people\nAnthropogenic noise and song structure in Zonotrichia capensis: next steps\nEmerald glassfrog mating activity: question, data, people, next steps\nTemporal coordination of joint calling in water rails: next steps\nObtaining nature media with the R package suwo: people, next steps\nLeg condition and aversive stimuli modulate defensive behavior in Opiliones: next steps\nFamiliarity enhances coordination and efficiency in complex collective tasks: data\nHummingbird cognition evolution (OET proposal): question, people, next steps\nReproducible tools for annotating and quantifying acoustic signals (proposal): next steps\nHummingbird pose estimation: people, next steps\nOwl facial disc and vocal evolution: data, people, next steps, status\nSong type prevalence and degradation in long-billed hermits: people, next steps, status\nHeterospecific imitation in Phaeochroa cuvierii: question, data, people, next steps, status\nEarth Forest Fertilization Experiment (soils and litter): next steps, status\nBiology olympiad results analysis: people, next steps, status\nEvolution of parrot vocal repertoires: question, data, people, next steps, status\nBird song and second-language learning (UCREA): people, next steps, status\nPerformance of DAGs vs model selection: people, next steps, status\nComparative bird song evolution (Macaulay Library annotation): question, people, next steps, status\nCall degradation in Limnonectes palavanensis: question, data, people, next steps, status\nProyecto Tlaloc: question, people, next steps, status\nDegradation simulation: people, next steps, status\nCryptic species in Pseudasthenes: people, next steps, status\nEvolution of bat distress calls: question, people, next steps, status\nOophaga call detection: people, next steps, status\nPhyllostomid call evolution: question, data, people, next steps, status\nHummingbird song evolution: next steps\nHummingbird song degradation: people\nBat diversity in Brunca caves: people, next steps\nRFID-based wireless system for behavioral monitoring: people, next steps\naSCR: question, people\nHarmony in songbird song: question, people, next steps\nCurated rat USV training data set: people"
+    "text": "Fields still marked TBD in projects.yml, unknown statuses, or folders that no longer exist.\n\nBird ID Quiz: next steps\nRoad noise and bird vocal activity in a tropical dry forest: people\nVocal character displacement in southern capuchinos: people, next steps\nGenerating long-billed hermit songs: people\nCape parrot vocal dialects: people, next steps\nSqueakID (USV detection app): people\nLong-billed hermit song amplitude: next steps\nSpatial variation in Vervain Hummingbird song: people\nAnthropogenic noise and song structure in Zonotrichia capensis: next steps\nEmerald glassfrog mating activity: question, data, people, next steps\nTemporal coordination of joint calling in water rails: next steps\nObtaining nature media with the R package suwo: people, next steps\nLeg condition and aversive stimuli modulate defensive behavior in Opiliones: next steps\nFamiliarity enhances coordination and efficiency in complex collective tasks: data\nHummingbird cognition evolution (OET proposal): question, people, next steps\nReproducible tools for annotating and quantifying acoustic signals (proposal): next steps\nHummingbird pose estimation: people, next steps\nOwl facial disc and vocal evolution: data, people, next steps, status\nSong type prevalence and degradation in long-billed hermits: people, next steps, status\nHeterospecific imitation in Phaeochroa cuvierii: question, data, people, next steps, status\nEarth Forest Fertilization Experiment (soils and litter): next steps, status\nBiology olympiad results analysis: people, next steps, status\nEvolution of parrot vocal repertoires: question, data, people, next steps, status\nBird song and second-language learning (UCREA): people, next steps, status\nPerformance of DAGs vs model selection: people, next steps, status\nComparative bird song evolution (Macaulay Library annotation): question, people, next steps, status\nCall degradation in Limnonectes palavanensis: question, data, people, next steps, status\nProyecto Tlaloc: question, people, next steps, status\nDegradation simulation: people, next steps, status\nCryptic species in Pseudasthenes: people, next steps, status\nEvolution of bat distress calls: question, people, next steps, status\nOophaga call detection: people, next steps, status\nPhyllostomid call evolution: question, data, people, next steps, status\nHummingbird song evolution: next steps\nHummingbird song degradation: people\nBat diversity in Brunca caves: people, next steps\nRFID-based wireless system for behavioral monitoring: people, next steps\naSCR: question, people\nHarmony in songbird song: question, people, next steps\nCurated rat USV training data set: people"
   },
   {
     "objectID": "projects/phyllostomid_calls.html",
@@ -2517,7 +2517,7 @@
     "href": "index.html",
     "title": "Research projects",
     "section": "",
-    "text": "Updated 2026-12-18 · 87 projects · 48 publications.\nRed date = no activity in the last two years. Last activity is the latest git commit or file change in the project folders. Click a column header to sort."
+    "text": "Updated 2026-12-19 · 87 projects · 48 publications.\nRed date = no activity in the last two years. Last activity is the latest git commit or file change in the project folders. Click a column header to sort."
   },
   {
     "objectID": "index.html#theme-bats",
@@ -3105,7 +3105,7 @@
     "href": "projects/lbh_cultural_evolution.html",
     "title": "Birdsong cultural evolution through the fossilized birth-death process",
     "section": "",
-    "text": "active · Long-billed hermit · last activity 2026-12-18"
+    "text": "active · Long-billed hermit · last activity 2026-12-19"
   },
   {
     "objectID": "projects/lbh_cultural_evolution.html#question",
@@ -4470,7 +4470,7 @@
     "href": "projects/ebird_quiz.html",
     "title": "Bird ID Quiz",
     "section": "",
-    "text": "active · Software · last activity 2026-12-14"
+    "text": "active · Software · last activity 2026-12-19"
   },
   {
     "objectID": "projects/ebird_quiz.html#question",
