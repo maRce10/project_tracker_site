@@ -2517,7 +2517,7 @@
     "href": "index.html",
     "title": "Research projects",
     "section": "",
-    "text": "Updated 2026-12-18 · 87 projects · 48 publications. Built from projects.yml with Rscript build.R.\nRed date = no activity in the last two years. Last activity is the latest git commit or file change in the project folders. Click a column header to sort."
+    "text": "Updated 2026-12-18 · 87 projects · 48 publications.\nRed date = no activity in the last two years. Last activity is the latest git commit or file change in the project folders. Click a column header to sort."
   },
   {
     "objectID": "index.html#theme-bats",
