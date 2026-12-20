@@ -4,7 +4,7 @@
     "href": "needs-input.html",
     "title": "Needs input",
     "section": "",
-    "text": "Fields still marked TBD in projects.yml, unknown statuses, or folders that no longer exist.\n\nBird ID Quiz: next steps\nRoad noise and bird vocal activity in a tropical dry forest: people\nVocal character displacement in southern capuchinos: people, next steps\nGenerating long-billed hermit songs: people\nCape parrot vocal dialects: people, next steps\nSqueakID (USV detection app): people\nLong-billed hermit song amplitude: next steps\nSpatial variation in Vervain Hummingbird song: people\nAnthropogenic noise and song structure in Zonotrichia capensis: next steps\nEmerald glassfrog mating activity: question, data, people, next steps\nTemporal coordination of joint calling in water rails: next steps\nObtaining nature media with the R package suwo: people, next steps\nLeg condition and aversive stimuli modulate defensive behavior in Opiliones: next steps\nFamiliarity enhances coordination and efficiency in complex collective tasks: data\nHummingbird cognition evolution (OET proposal): question, people, next steps\nReproducible tools for annotating and quantifying acoustic signals (proposal): next steps\nHummingbird pose estimation: people, next steps\nOwl facial disc and vocal evolution: data, people, next steps, status\nSong type prevalence and degradation in long-billed hermits: people, next steps, status\nHeterospecific imitation in Phaeochroa cuvierii: question, data, people, next steps, status\nEarth Forest Fertilization Experiment (soils and litter): next steps, status\nBiology olympiad results analysis: people, next steps, status\nEvolution of parrot vocal repertoires: question, data, people, next steps, status\nBird song and second-language learning (UCREA): people, next steps, status\nPerformance of DAGs vs model selection: people, next steps, status\nComparative bird song evolution (Macaulay Library annotation): question, people, next steps, status\nCall degradation in Limnonectes palavanensis: question, data, people, next steps, status\nProyecto Tlaloc: question, people, next steps, status\nDegradation simulation: people, next steps, status\nCryptic species in Pseudasthenes: people, next steps, status\nEvolution of bat distress calls: question, people, next steps, status\nOophaga call detection: people, next steps, status\nPhyllostomid call evolution: question, data, people, next steps, status\nHummingbird song evolution: next steps\nHummingbird song degradation: people\nBat diversity in Brunca caves: people, next steps\nRFID-based wireless system for behavioral monitoring: people, next steps\naSCR: question, people\nHarmony in songbird song: question, people, next steps\nCurated rat USV training data set: people"
+    "text": "Fields still marked TBD in projects.yml, unknown statuses, or folders that no longer exist.\n\nBird ID Quiz: next steps\nRoad noise and bird vocal activity in a tropical dry forest: people\nVocal character displacement in southern capuchinos: people, next steps\nGenerating long-billed hermit songs: people\nCape parrot vocal dialects: people, next steps\nSqueakID (USV detection app): people\nLong-billed hermit song amplitude: next steps\nAnthropogenic noise and song structure in Zonotrichia capensis: next steps\nSpatial variation in Vervain Hummingbird song: people\nEmerald glassfrog mating activity: question, data, people, next steps\nTemporal coordination of joint calling in water rails: next steps\nObtaining nature media with the R package suwo: people, next steps\nLeg condition and aversive stimuli modulate defensive behavior in Opiliones: next steps\nFamiliarity enhances coordination and efficiency in complex collective tasks: data\nHummingbird cognition evolution (OET proposal): question, people, next steps\nReproducible tools for annotating and quantifying acoustic signals (proposal): next steps\nHummingbird pose estimation: people, next steps\nOwl facial disc and vocal evolution: data, people, next steps, status\nSong type prevalence and degradation in long-billed hermits: people, next steps, status\nHeterospecific imitation in Phaeochroa cuvierii: question, data, people, next steps, status\nEarth Forest Fertilization Experiment (soils and litter): next steps, status\nBiology olympiad results analysis: people, next steps, status\nEvolution of parrot vocal repertoires: question, data, people, next steps, status\nBird song and second-language learning (UCREA): people, next steps, status\nPerformance of DAGs vs model selection: people, next steps, status\nComparative bird song evolution (Macaulay Library annotation): question, people, next steps, status\nCall degradation in Limnonectes palavanensis: question, data, people, next steps, status\nProyecto Tlaloc: question, people, next steps, status\nDegradation simulation: people, next steps, status\nCryptic species in Pseudasthenes: people, next steps, status\nEvolution of bat distress calls: question, people, next steps, status\nOophaga call detection: people, next steps, status\nPhyllostomid call evolution: question, data, people, next steps, status\nHummingbird song evolution: next steps\nHummingbird song degradation: people\nBat diversity in Brunca caves: people, next steps\nRFID-based wireless system for behavioral monitoring: people, next steps\naSCR: question, people\nHarmony in songbird song: question, people, next steps\nCurated rat USV training data set: people"
   },
   {
     "objectID": "projects/phyllostomid_calls.html",
@@ -1082,7 +1082,7 @@
     "href": "projects/hummingbird_song_degradation.html#more-in-hummingbirds",
     "title": "Hummingbird song degradation",
     "section": "More in Hummingbirds",
-    "text": "More in Hummingbirds\n\nSpatial variation in Vervain Hummingbird song active\nSound types within hummingbird song elements active\nHummingbird cognition evolution (OET proposal) proposal\nHummingbird pose estimation paused\nHeterospecific imitation in Phaeochroa cuvierii unknown\nHummingbird song evolution dormant\nField cognition in hummingbirds published\nForaging, fear and behavioral variation in a traplining hummingbird published\nSexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule published"
+    "text": "More in Hummingbirds\n\nSound types within hummingbird song elements active\nSpatial variation in Vervain Hummingbird song active\nHummingbird cognition evolution (OET proposal) proposal\nHummingbird pose estimation paused\nHeterospecific imitation in Phaeochroa cuvierii unknown\nHummingbird song evolution dormant\nField cognition in hummingbirds published\nForaging, fear and behavioral variation in a traplining hummingbird published\nSexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule published"
   },
   {
     "objectID": "projects/thyroptera_ontogeny.html",
@@ -1194,7 +1194,7 @@
     "href": "projects/hummingbird_song_evolution.html#more-in-hummingbirds",
     "title": "Hummingbird song evolution",
     "section": "More in Hummingbirds",
-    "text": "More in Hummingbirds\n\nSpatial variation in Vervain Hummingbird song active\nSound types within hummingbird song elements active\nHummingbird cognition evolution (OET proposal) proposal\nHummingbird pose estimation paused\nHeterospecific imitation in Phaeochroa cuvierii unknown\nHummingbird song degradation dormant\nField cognition in hummingbirds published\nForaging, fear and behavioral variation in a traplining hummingbird published\nSexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule published"
+    "text": "More in Hummingbirds\n\nSound types within hummingbird song elements active\nSpatial variation in Vervain Hummingbird song active\nHummingbird cognition evolution (OET proposal) proposal\nHummingbird pose estimation paused\nHeterospecific imitation in Phaeochroa cuvierii unknown\nHummingbird song degradation dormant\nField cognition in hummingbirds published\nForaging, fear and behavioral variation in a traplining hummingbird published\nSexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule published"
   },
   {
     "objectID": "projects/female_song.html",
@@ -1481,7 +1481,7 @@
     "href": "projects/vervain_hummingbird.html",
     "title": "Spatial variation in Vervain Hummingbird song",
     "section": "",
-    "text": "active · Hummingbirds · last activity 2026-10-31"
+    "text": "active · Hummingbirds · last activity 2026-10-30"
   },
   {
     "objectID": "projects/vervain_hummingbird.html#question",
@@ -1768,7 +1768,7 @@
     "href": "projects/lbh_song_amplitude.html",
     "title": "Long-billed hermit song amplitude",
     "section": "",
-    "text": "active · Long-billed hermit · last activity 2026-12-06"
+    "text": "active · Long-billed hermit · last activity 2026-12-05"
   },
   {
     "objectID": "projects/lbh_song_amplitude.html#question",
@@ -2118,7 +2118,7 @@
     "href": "projects/traplining_fear.html",
     "title": "Foraging, fear and behavioral variation in a traplining hummingbird",
     "section": "",
-    "text": "published · Hummingbirds · last activity 2015-08-14 (no activity in 2+ years)"
+    "text": "published · Hummingbirds · last activity 2015-08-13 (no activity in 2+ years)"
   },
   {
     "objectID": "projects/traplining_fear.html#question",
@@ -2167,7 +2167,7 @@
     "href": "projects/traplining_fear.html#more-in-hummingbirds",
     "title": "Foraging, fear and behavioral variation in a traplining hummingbird",
     "section": "More in Hummingbirds",
-    "text": "More in Hummingbirds\n\nSpatial variation in Vervain Hummingbird song active\nSound types within hummingbird song elements active\nHummingbird cognition evolution (OET proposal) proposal\nHummingbird pose estimation paused\nHeterospecific imitation in Phaeochroa cuvierii unknown\nHummingbird song evolution dormant\nHummingbird song degradation dormant\nField cognition in hummingbirds published\nSexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule published"
+    "text": "More in Hummingbirds\n\nSound types within hummingbird song elements active\nSpatial variation in Vervain Hummingbird song active\nHummingbird cognition evolution (OET proposal) proposal\nHummingbird pose estimation paused\nHeterospecific imitation in Phaeochroa cuvierii unknown\nHummingbird song evolution dormant\nHummingbird song degradation dormant\nField cognition in hummingbirds published\nSexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule published"
   },
   {
     "objectID": "projects/brunca_caves.html",
@@ -2531,7 +2531,7 @@
     "href": "index.html#theme-hummingbirds",
     "title": "Research projects",
     "section": "Hummingbirds",
-    "text": "Hummingbirds\n\nSpatial variation in Vervain Hummingbird song active\nSound types within hummingbird song elements active\nHummingbird cognition evolution (OET proposal) proposal\nHummingbird pose estimation paused\nHeterospecific imitation in Phaeochroa cuvierii unknown\nHummingbird song evolution dormant\nHummingbird song degradation dormant\nField cognition in hummingbirds published\nForaging, fear and behavioral variation in a traplining hummingbird published\nSexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule published"
+    "text": "Hummingbirds\n\nSound types within hummingbird song elements active\nSpatial variation in Vervain Hummingbird song active\nHummingbird cognition evolution (OET proposal) proposal\nHummingbird pose estimation paused\nHeterospecific imitation in Phaeochroa cuvierii unknown\nHummingbird song evolution dormant\nHummingbird song degradation dormant\nField cognition in hummingbirds published\nForaging, fear and behavioral variation in a traplining hummingbird published\nSexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule published"
   },
   {
     "objectID": "index.html#theme-invertebrates",
@@ -2818,7 +2818,7 @@
     "href": "projects/hummingbird_cognition_evolution.html",
     "title": "Hummingbird cognition evolution (OET proposal)",
     "section": "",
-    "text": "proposal · Hummingbirds · last activity 2026-12-02"
+    "text": "proposal · Hummingbirds · last activity 2026-12-01"
   },
   {
     "objectID": "projects/hummingbird_cognition_evolution.html#question",
@@ -2874,7 +2874,7 @@
     "href": "projects/hummingbird_cognition_evolution.html#more-in-hummingbirds",
     "title": "Hummingbird cognition evolution (OET proposal)",
     "section": "More in Hummingbirds",
-    "text": "More in Hummingbirds\n\nSpatial variation in Vervain Hummingbird song active\nSound types within hummingbird song elements active\nHummingbird pose estimation paused\nHeterospecific imitation in Phaeochroa cuvierii unknown\nHummingbird song evolution dormant\nHummingbird song degradation dormant\nField cognition in hummingbirds published\nForaging, fear and behavioral variation in a traplining hummingbird published\nSexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule published"
+    "text": "More in Hummingbirds\n\nSound types within hummingbird song elements active\nSpatial variation in Vervain Hummingbird song active\nHummingbird pose estimation paused\nHeterospecific imitation in Phaeochroa cuvierii unknown\nHummingbird song evolution dormant\nHummingbird song degradation dormant\nField cognition in hummingbirds published\nForaging, fear and behavioral variation in a traplining hummingbird published\nSexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule published"
   },
   {
     "objectID": "projects/barulho.html",
@@ -3161,7 +3161,7 @@
     "href": "projects/hummingbird_field_cognition.html#more-in-hummingbirds",
     "title": "Field cognition in hummingbirds",
     "section": "More in Hummingbirds",
-    "text": "More in Hummingbirds\n\nSpatial variation in Vervain Hummingbird song active\nSound types within hummingbird song elements active\nHummingbird cognition evolution (OET proposal) proposal\nHummingbird pose estimation paused\nHeterospecific imitation in Phaeochroa cuvierii unknown\nHummingbird song evolution dormant\nHummingbird song degradation dormant\nForaging, fear and behavioral variation in a traplining hummingbird published\nSexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule published"
+    "text": "More in Hummingbirds\n\nSound types within hummingbird song elements active\nSpatial variation in Vervain Hummingbird song active\nHummingbird cognition evolution (OET proposal) proposal\nHummingbird pose estimation paused\nHeterospecific imitation in Phaeochroa cuvierii unknown\nHummingbird song evolution dormant\nHummingbird song degradation dormant\nForaging, fear and behavioral variation in a traplining hummingbird published\nSexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule published"
   },
   {
     "objectID": "projects/hummingbird_dimorphism.html",
@@ -3217,14 +3217,14 @@
     "href": "projects/hummingbird_dimorphism.html#more-in-hummingbirds",
     "title": "Sexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule",
     "section": "More in Hummingbirds",
-    "text": "More in Hummingbirds\n\nSpatial variation in Vervain Hummingbird song active\nSound types within hummingbird song elements active\nHummingbird cognition evolution (OET proposal) proposal\nHummingbird pose estimation paused\nHeterospecific imitation in Phaeochroa cuvierii unknown\nHummingbird song evolution dormant\nHummingbird song degradation dormant\nField cognition in hummingbirds published\nForaging, fear and behavioral variation in a traplining hummingbird published"
+    "text": "More in Hummingbirds\n\nSound types within hummingbird song elements active\nSpatial variation in Vervain Hummingbird song active\nHummingbird cognition evolution (OET proposal) proposal\nHummingbird pose estimation paused\nHeterospecific imitation in Phaeochroa cuvierii unknown\nHummingbird song evolution dormant\nHummingbird song degradation dormant\nField cognition in hummingbirds published\nForaging, fear and behavioral variation in a traplining hummingbird published"
   },
   {
     "objectID": "projects/phaeochroa_imitation.html",
     "href": "projects/phaeochroa_imitation.html",
     "title": "Heterospecific imitation in Phaeochroa cuvierii",
     "section": "",
-    "text": "unknown · Hummingbirds · last activity 2026-10-13"
+    "text": "unknown · Hummingbirds · last activity 2026-10-12"
   },
   {
     "objectID": "projects/phaeochroa_imitation.html#question",
@@ -3273,7 +3273,7 @@
     "href": "projects/phaeochroa_imitation.html#more-in-hummingbirds",
     "title": "Heterospecific imitation in Phaeochroa cuvierii",
     "section": "More in Hummingbirds",
-    "text": "More in Hummingbirds\n\nSpatial variation in Vervain Hummingbird song active\nSound types within hummingbird song elements active\nHummingbird cognition evolution (OET proposal) proposal\nHummingbird pose estimation paused\nHummingbird song evolution dormant\nHummingbird song degradation dormant\nField cognition in hummingbirds published\nForaging, fear and behavioral variation in a traplining hummingbird published\nSexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule published"
+    "text": "More in Hummingbirds\n\nSound types within hummingbird song elements active\nSpatial variation in Vervain Hummingbird song active\nHummingbird cognition evolution (OET proposal) proposal\nHummingbird pose estimation paused\nHummingbird song evolution dormant\nHummingbird song degradation dormant\nField cognition in hummingbirds published\nForaging, fear and behavioral variation in a traplining hummingbird published\nSexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule published"
   },
   {
     "objectID": "projects/olimpiadas_biologia.html",
@@ -3336,7 +3336,7 @@
     "href": "projects/rfid_feeder.html",
     "title": "An RFID-based smart feeder for hummingbirds",
     "section": "",
-    "text": "published · Methods · last activity 2015-02-09 (no activity in 2+ years)"
+    "text": "published · Methods · last activity 2015-02-08 (no activity in 2+ years)"
   },
   {
     "objectID": "projects/rfid_feeder.html#question",
@@ -3497,7 +3497,7 @@
     "href": "projects/hummer_pose_estimation.html#more-in-hummingbirds",
     "title": "Hummingbird pose estimation",
     "section": "More in Hummingbirds",
-    "text": "More in Hummingbirds\n\nSpatial variation in Vervain Hummingbird song active\nSound types within hummingbird song elements active\nHummingbird cognition evolution (OET proposal) proposal\nHeterospecific imitation in Phaeochroa cuvierii unknown\nHummingbird song evolution dormant\nHummingbird song degradation dormant\nField cognition in hummingbirds published\nForaging, fear and behavioral variation in a traplining hummingbird published\nSexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule published"
+    "text": "More in Hummingbirds\n\nSound types within hummingbird song elements active\nSpatial variation in Vervain Hummingbird song active\nHummingbird cognition evolution (OET proposal) proposal\nHeterospecific imitation in Phaeochroa cuvierii unknown\nHummingbird song evolution dormant\nHummingbird song degradation dormant\nField cognition in hummingbirds published\nForaging, fear and behavioral variation in a traplining hummingbird published\nSexual dimorphism in hummingbirds along ecological gradients and Rensch’s rule published"
   },
   {
     "objectID": "projects/parrot_call_evolution.html",
@@ -3749,7 +3749,7 @@
     "href": "projects/owl_vocal_evolution.html",
     "title": "Owl facial disc and vocal evolution",
     "section": "",
-    "text": "unknown · Other birds · last activity 2026-11-03"
+    "text": "unknown · Other birds · last activity 2026-11-02"
   },
   {
     "objectID": "projects/owl_vocal_evolution.html#question",
@@ -4414,7 +4414,7 @@
     "href": "projects/lbh_song_generation.html",
     "title": "Generating long-billed hermit songs",
     "section": "",
-    "text": "active · Long-billed hermit · last activity 2026-12-13"
+    "text": "active · Long-billed hermit · last activity 2026-12-12"
   },
   {
     "objectID": "projects/lbh_song_generation.html#question",
@@ -4645,7 +4645,7 @@
     "href": "projects/hummingbird_song_elements.html",
     "title": "Sound types within hummingbird song elements",
     "section": "",
-    "text": "active · Hummingbirds · last activity 2020-04-10 (no activity in 2+ years)"
+    "text": "active · Hummingbirds · last activity 2026-12-19"
   },
   {
     "objectID": "projects/hummingbird_song_elements.html#question",
