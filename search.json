@@ -4,7 +4,7 @@
     "href": "needs-input.html",
     "title": "Needs input",
     "section": "",
-    "text": "Fields still marked TBD in projects.yml, unknown statuses, or folders that no longer exist.\n\nGenerating long-billed hermit songs: people\nSqueakID (USV detection app): people\nBird ID Quiz: next steps\nRoad noise and bird vocal activity in a tropical dry forest: people\nVocal character displacement in southern capuchinos: people, next steps\nCape parrot vocal dialects: people, next steps\nLong-billed hermit song amplitude: next steps\nAnthropogenic noise and song structure in Zonotrichia capensis: next steps\nSpatial variation in Vervain Hummingbird song: people\nEmerald glassfrog mating activity: question, data, people, next steps\nTemporal coordination of joint calling in water rails: next steps\nObtaining nature media with the R package suwo: people, next steps\nLeg condition and aversive stimuli modulate defensive behavior in Opiliones: next steps\nFamiliarity enhances coordination and efficiency in complex collective tasks: data\nHummingbird cognition evolution (OET proposal): question, people, next steps\nReproducible tools for annotating and quantifying acoustic signals (proposal): next steps\nHummingbird pose estimation: people, next steps\nOwl facial disc and vocal evolution: data, people, next steps, status\nSong type prevalence and degradation in long-billed hermits: people, next steps, status\nHeterospecific imitation in Phaeochroa cuvierii: question, data, people, next steps, status\nEarth Forest Fertilization Experiment (soils and litter): next steps, status\nBiology olympiad results analysis: people, next steps, status\nEvolution of parrot vocal repertoires: question, data, people, next steps, status\nBird song and second-language learning (UCREA): people, next steps, status\nPerformance of DAGs vs model selection: people, next steps, status\nComparative bird song evolution (Macaulay Library annotation): question, people, next steps, status\nCall degradation in Limnonectes palavanensis: question, data, people, next steps, status\nProyecto Tlaloc: question, people, next steps, status\nDegradation simulation: people, next steps, status\nCryptic species in Pseudasthenes: people, next steps, status\nEvolution of bat distress calls: question, people, next steps, status\nOophaga call detection: people, next steps, status\nPhyllostomid call evolution: question, data, people, next steps, status\nHummingbird song evolution: next steps\nHummingbird song degradation: people\nBat diversity in Brunca caves: people, next steps\nRFID-based wireless system for behavioral monitoring: people, next steps\naSCR: question, people\nHarmony in songbird song: question, people, next steps\nCurated rat USV training data set: people"
+    "text": "Fields still marked TBD in projects.yml, unknown statuses, or folders that no longer exist.\n\nBird ID Quiz: next steps\nGenerating long-billed hermit songs: people\nSqueakID (USV detection app): people\nRoad noise and bird vocal activity in a tropical dry forest: people\nVocal character displacement in southern capuchinos: people, next steps\nCape parrot vocal dialects: people, next steps\nLong-billed hermit song amplitude: next steps\nAnthropogenic noise and song structure in Zonotrichia capensis: next steps\nSpatial variation in Vervain Hummingbird song: people\nEmerald glassfrog mating activity: question, data, people, next steps\nTemporal coordination of joint calling in water rails: next steps\nLeg condition and aversive stimuli modulate defensive behavior in Opiliones: next steps\nObtaining nature media with the R package suwo: people\nFamiliarity enhances coordination and efficiency in complex collective tasks: data\nHummingbird cognition evolution (OET proposal): question, people, next steps\nReproducible tools for annotating and quantifying acoustic signals (proposal): next steps\nHummingbird pose estimation: people, next steps\nOwl facial disc and vocal evolution: data, people, next steps, status\nSong type prevalence and degradation in long-billed hermits: people, next steps, status\nHeterospecific imitation in Phaeochroa cuvierii: question, data, people, next steps, status\nEarth Forest Fertilization Experiment (soils and litter): next steps, status\nBiology olympiad results analysis: people, next steps, status\nEvolution of parrot vocal repertoires: question, data, people, next steps, status\nBird song and second-language learning (UCREA): people, next steps, status\nPerformance of DAGs vs model selection: people, next steps, status\nComparative bird song evolution (Macaulay Library annotation): question, people, next steps, status\nCall degradation in Limnonectes palavanensis: question, data, people, next steps, status\nProyecto Tlaloc: question, people, next steps, status\nDegradation simulation: people, next steps, status\nCryptic species in Pseudasthenes: people, next steps, status\nEvolution of bat distress calls: question, people, next steps, status\nPhyllostomid call evolution: question, data, people, next steps, status\nOophaga call detection: people, next steps, status, folders\nHummingbird song evolution: next steps\nBat diversity in Brunca caves: people, next steps\nRFID-based wireless system for behavioral monitoring: people, next steps\naSCR: question, people\nHarmony in songbird song: question, people, next steps\nHummingbird song degradation: people, folders\nCurated rat USV training data set: people\nChronic stress and contact call plasticity in budgerigars: folders\nBudgerigar call analysis (FoxP2 experiment): folders"
   },
   {
     "objectID": "projects/phyllostomid_calls.html",
@@ -116,7 +116,7 @@
     "href": "projects/comparative_bioacoustics_roadmap.html#more-in-methods",
     "title": "Comparative bioacoustics, a roadmap for quantifying and comparing animal sounds",
     "section": "More in Methods",
-    "text": "More in Methods\n\nObtaining nature media with the R package suwo writing\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
+    "text": "More in Methods\n\nObtaining nature media with the R package suwo submitted\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
   },
   {
     "objectID": "projects/frog_quiz.html",
@@ -172,7 +172,7 @@
     "href": "projects/frog_quiz.html#more-in-software",
     "title": "Frog ID Quiz",
     "section": "More in Software",
-    "text": "More in Software\n\nSqueakID (USV detection app) active\nBird ID Quiz active\nohun, diagnosing and optimizing automatic sound event detection published\nbaRulho, quantifying degradation in animal acoustic signals published\nwarbleR, streamlining analysis of animal acoustic signals in R published\nRraven, connecting R and Raven published"
+    "text": "More in Software\n\nBird ID Quiz active\nSqueakID (USV detection app) active\nohun, diagnosing and optimizing automatic sound event detection published\nbaRulho, quantifying degradation in animal acoustic signals published\nwarbleR, streamlining analysis of animal acoustic signals in R published\nRraven, connecting R and Raven published"
   },
   {
     "objectID": "projects/myotis_degradation.html",
@@ -291,7 +291,7 @@
     "href": "projects/conservation_bioacoustics_review.html#more-in-methods",
     "title": "The role of conservation bioacoustics in achieving global biodiversity goals",
     "section": "More in Methods",
-    "text": "More in Methods\n\nObtaining nature media with the R package suwo writing\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
+    "text": "More in Methods\n\nObtaining nature media with the R package suwo submitted\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
   },
   {
     "objectID": "projects/reproducible_bioacoustics.html",
@@ -347,7 +347,7 @@
     "href": "projects/reproducible_bioacoustics.html#more-in-methods",
     "title": "Reproducible tools for annotating and quantifying acoustic signals (proposal)",
     "section": "More in Methods",
-    "text": "More in Methods\n\nObtaining nature media with the R package suwo writing\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
+    "text": "More in Methods\n\nObtaining nature media with the R package suwo submitted\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
   },
   {
     "objectID": "projects/microcerculus_variation.html",
@@ -410,7 +410,7 @@
     "href": "projects/rat_behavior.html",
     "title": "Automatic classification of rat behavior (CIN-2)",
     "section": "",
-    "text": "active · Rats (CIN) · last activity 2026-12-20"
+    "text": "active · Rats (CIN) · last activity 2026-12-21"
   },
   {
     "objectID": "projects/rat_behavior.html#question",
@@ -522,7 +522,7 @@
     "href": "projects/pi_rfid_readers.html#more-in-methods",
     "title": "RFID-based wireless system for behavioral monitoring",
     "section": "More in Methods",
-    "text": "More in Methods\n\nObtaining nature media with the R package suwo writing\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
+    "text": "More in Methods\n\nObtaining nature media with the R package suwo submitted\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
   },
   {
     "objectID": "projects/waterrail_coordination.html",
@@ -585,7 +585,7 @@
     "href": "projects/ebird_quiz.html",
     "title": "Bird ID Quiz",
     "section": "",
-    "text": "active · Software · last activity 2026-12-20"
+    "text": "active · Software · last activity 2026-12-24"
   },
   {
     "objectID": "projects/ebird_quiz.html#question",
@@ -690,7 +690,7 @@
     "href": "projects/ohun.html#more-in-software",
     "title": "ohun, diagnosing and optimizing automatic sound event detection",
     "section": "More in Software",
-    "text": "More in Software\n\nSqueakID (USV detection app) active\nBird ID Quiz active\nFrog ID Quiz active\nbaRulho, quantifying degradation in animal acoustic signals published\nwarbleR, streamlining analysis of animal acoustic signals in R published\nRraven, connecting R and Raven published"
+    "text": "More in Software\n\nBird ID Quiz active\nSqueakID (USV detection app) active\nFrog ID Quiz active\nbaRulho, quantifying degradation in animal acoustic signals published\nwarbleR, streamlining analysis of animal acoustic signals in R published\nRraven, connecting R and Raven published"
   },
   {
     "objectID": "projects/house_wren_noise.html",
@@ -858,7 +858,7 @@
     "href": "projects/acoustic_diversity_ml.html#more-in-methods",
     "title": "A machine learning approach for classifying and quantifying acoustic diversity",
     "section": "More in Methods",
-    "text": "More in Methods\n\nObtaining nature media with the R package suwo writing\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
+    "text": "More in Methods\n\nObtaining nature media with the R package suwo submitted\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
   },
   {
     "objectID": "projects/rat_usv_training_data.html",
@@ -921,7 +921,7 @@
     "href": "projects/budgie_stress.html",
     "title": "Chronic stress and contact call plasticity in budgerigars",
     "section": "",
-    "text": "published · Parrots · last activity 2025-12-08"
+    "text": "published · Parrots · last activity 2021-06-18 (no activity in 2+ years)"
   },
   {
     "objectID": "projects/budgie_stress.html#question",
@@ -956,14 +956,14 @@
     "href": "projects/budgie_stress.html#links",
     "title": "Chronic stress and contact call plasticity in budgerigars",
     "section": "Links",
-    "text": "Links\n\nGitHub repo"
+    "text": "Links\nNone yet."
   },
   {
     "objectID": "projects/budgie_stress.html#folders",
     "href": "projects/budgie_stress.html#folders",
     "title": "Chronic stress and contact call plasticity in budgerigars",
     "section": "Folders",
-    "text": "Folders\n\n~/Dropbox/Projects/budgie_inbre_stress_vocal_output\n~/Dropbox/Projects/budgie_inbre_stress2"
+    "text": "Folders\n\n~/Dropbox/Projects/budgie_inbre_stress_vocal_output (missing)\n~/Dropbox/Projects/budgie_inbre_stress2"
   },
   {
     "objectID": "projects/budgie_stress.html#more-in-parrots",
@@ -1033,7 +1033,7 @@
     "href": "projects/hummingbird_song_degradation.html",
     "title": "Hummingbird song degradation",
     "section": "",
-    "text": "dormant · Hummingbirds · last activity 2024-04-19 (no activity in 2+ years)"
+    "text": "dormant · Hummingbirds · last activity unknown"
   },
   {
     "objectID": "projects/hummingbird_song_degradation.html#question",
@@ -1068,14 +1068,14 @@
     "href": "projects/hummingbird_song_degradation.html#links",
     "title": "Hummingbird song degradation",
     "section": "Links",
-    "text": "Links\n\nGitHub repo"
+    "text": "Links\nNone yet."
   },
   {
     "objectID": "projects/hummingbird_song_degradation.html#folders",
     "href": "projects/hummingbird_song_degradation.html#folders",
     "title": "Hummingbird song degradation",
     "section": "Folders",
-    "text": "Folders\n\n~/Dropbox/Projects/hummingbird_song_degradation"
+    "text": "Folders\n\n~/Dropbox/Projects/hummingbird_song_degradation (missing)"
   },
   {
     "objectID": "projects/hummingbird_song_degradation.html#more-in-hummingbirds",
@@ -1145,7 +1145,7 @@
     "href": "projects/hummingbird_song_evolution.html",
     "title": "Hummingbird song evolution",
     "section": "",
-    "text": "dormant · Hummingbirds · last activity 2026-12-03"
+    "text": "dormant · Hummingbirds · last activity 2026-12-21"
   },
   {
     "objectID": "projects/hummingbird_song_evolution.html#question",
@@ -1376,7 +1376,7 @@
     "href": "projects/oophaga.html",
     "title": "Oophaga call detection",
     "section": "",
-    "text": "unknown · Frogs · last activity 2023-02-19 (no activity in 2+ years)"
+    "text": "unknown · Frogs · last activity unknown"
   },
   {
     "objectID": "projects/oophaga.html#question",
@@ -1418,7 +1418,7 @@
     "href": "projects/oophaga.html#folders",
     "title": "Oophaga call detection",
     "section": "Folders",
-    "text": "Folders\n\n~/Dropbox/Projects/oophaga"
+    "text": "Folders\n\n~/Dropbox/Projects/oophaga (missing)"
   },
   {
     "objectID": "projects/oophaga.html#more-in-frogs",
@@ -1586,7 +1586,7 @@
     "href": "projects/lbh_vocal_learning.html#more-in-long-billed-hermit",
     "title": "Vocal and visual learning in long-billed hermits",
     "section": "More in Long-billed hermit",
-    "text": "More in Long-billed hermit\n\nGenerating long-billed hermit songs active\nBirdsong cultural evolution through the fossilized birth-death process active\nLong-billed hermit song amplitude active\nResident body size rather than a dear enemy effect shapes agonistic encounters on a hummingbird lek writing\nSong type prevalence and degradation in long-billed hermits unknown\nWeapons, body size and spatial memory in long-billed hermit territoriality published\nContext-dependent coordinated singing in lekking long-billed hermits published"
+    "text": "More in Long-billed hermit\n\nBirdsong cultural evolution through the fossilized birth-death process active\nGenerating long-billed hermit songs active\nLong-billed hermit song amplitude active\nResident body size rather than a dear enemy effect shapes agonistic encounters on a hummingbird lek writing\nSong type prevalence and degradation in long-billed hermits unknown\nWeapons, body size and spatial memory in long-billed hermit territoriality published\nContext-dependent coordinated singing in lekking long-billed hermits published"
   },
   {
     "objectID": "projects/bellbird_mimicry.html",
@@ -1705,7 +1705,7 @@
     "href": "projects/lbh_dear_enemy.html#more-in-long-billed-hermit",
     "title": "Resident body size rather than a dear enemy effect shapes agonistic encounters on a hummingbird lek",
     "section": "More in Long-billed hermit",
-    "text": "More in Long-billed hermit\n\nGenerating long-billed hermit songs active\nBirdsong cultural evolution through the fossilized birth-death process active\nLong-billed hermit song amplitude active\nSong type prevalence and degradation in long-billed hermits unknown\nWeapons, body size and spatial memory in long-billed hermit territoriality published\nVocal and visual learning in long-billed hermits published\nContext-dependent coordinated singing in lekking long-billed hermits published"
+    "text": "More in Long-billed hermit\n\nBirdsong cultural evolution through the fossilized birth-death process active\nGenerating long-billed hermit songs active\nLong-billed hermit song amplitude active\nSong type prevalence and degradation in long-billed hermits unknown\nWeapons, body size and spatial memory in long-billed hermit territoriality published\nVocal and visual learning in long-billed hermits published\nContext-dependent coordinated singing in lekking long-billed hermits published"
   },
   {
     "objectID": "projects/amazon_dialects.html",
@@ -1817,7 +1817,7 @@
     "href": "projects/lbh_song_amplitude.html#more-in-long-billed-hermit",
     "title": "Long-billed hermit song amplitude",
     "section": "More in Long-billed hermit",
-    "text": "More in Long-billed hermit\n\nGenerating long-billed hermit songs active\nBirdsong cultural evolution through the fossilized birth-death process active\nResident body size rather than a dear enemy effect shapes agonistic encounters on a hummingbird lek writing\nSong type prevalence and degradation in long-billed hermits unknown\nWeapons, body size and spatial memory in long-billed hermit territoriality published\nVocal and visual learning in long-billed hermits published\nContext-dependent coordinated singing in lekking long-billed hermits published"
+    "text": "More in Long-billed hermit\n\nBirdsong cultural evolution through the fossilized birth-death process active\nGenerating long-billed hermit songs active\nResident body size rather than a dear enemy effect shapes agonistic encounters on a hummingbird lek writing\nSong type prevalence and degradation in long-billed hermits unknown\nWeapons, body size and spatial memory in long-billed hermit territoriality published\nVocal and visual learning in long-billed hermits published\nContext-dependent coordinated singing in lekking long-billed hermits published"
   },
   {
     "objectID": "projects/squeakid.html",
@@ -1936,7 +1936,7 @@
     "href": "projects/lbh_cultural_evolution.html",
     "title": "Birdsong cultural evolution through the fossilized birth-death process",
     "section": "",
-    "text": "active · Long-billed hermit · last activity 2026-12-19"
+    "text": "active · Long-billed hermit · last activity 2026-12-22"
   },
   {
     "objectID": "projects/lbh_cultural_evolution.html#question",
@@ -2055,7 +2055,7 @@
     "href": "projects/f0_dataset.html#more-in-methods",
     "title": "Bioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline",
     "section": "More in Methods",
-    "text": "More in Methods\n\nObtaining nature media with the R package suwo writing\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
+    "text": "More in Methods\n\nObtaining nature media with the R package suwo submitted\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
   },
   {
     "objectID": "projects/thyroptera_team_familiarity.html",
@@ -2461,7 +2461,7 @@
     "href": "projects/field_courses.html",
     "title": "Field course projects",
     "section": "",
-    "text": "complete · Other · last activity 2026-11-15"
+    "text": "complete · Other · last activity 2026-12-25"
   },
   {
     "objectID": "projects/field_courses.html#question",
@@ -2510,7 +2510,7 @@
     "href": "index.html",
     "title": "Research projects",
     "section": "",
-    "text": "Updated 2026-12-20 · 88 projects · 48 publications.\nRed date = no activity in the last two years. Last activity is the latest git commit or file change in the project folders. Click a column header to sort."
+    "text": "Updated 2026-12-25 · 88 projects · 48 publications.\nRed date = no activity in the last two years. Last activity is the latest git commit or file change in the project folders. Click a column header to sort."
   },
   {
     "objectID": "index.html#theme-bats",
@@ -2545,14 +2545,14 @@
     "href": "index.html#theme-longbilledhermit",
     "title": "Research projects",
     "section": "Long-billed hermit",
-    "text": "Long-billed hermit\n\nGenerating long-billed hermit songs active\nBirdsong cultural evolution through the fossilized birth-death process active\nLong-billed hermit song amplitude active\nResident body size rather than a dear enemy effect shapes agonistic encounters on a hummingbird lek writing\nSong type prevalence and degradation in long-billed hermits unknown\nWeapons, body size and spatial memory in long-billed hermit territoriality published\nVocal and visual learning in long-billed hermits published\nContext-dependent coordinated singing in lekking long-billed hermits published"
+    "text": "Long-billed hermit\n\nBirdsong cultural evolution through the fossilized birth-death process active\nGenerating long-billed hermit songs active\nLong-billed hermit song amplitude active\nResident body size rather than a dear enemy effect shapes agonistic encounters on a hummingbird lek writing\nSong type prevalence and degradation in long-billed hermits unknown\nWeapons, body size and spatial memory in long-billed hermit territoriality published\nVocal and visual learning in long-billed hermits published\nContext-dependent coordinated singing in lekking long-billed hermits published"
   },
   {
     "objectID": "index.html#theme-methods",
     "href": "index.html#theme-methods",
     "title": "Research projects",
     "section": "Methods",
-    "text": "Methods\n\nObtaining nature media with the R package suwo writing\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
+    "text": "Methods\n\nObtaining nature media with the R package suwo submitted\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
   },
   {
     "objectID": "index.html#theme-other",
@@ -2587,7 +2587,7 @@
     "href": "index.html#theme-software",
     "title": "Research projects",
     "section": "Software",
-    "text": "Software\n\nSqueakID (USV detection app) active\nBird ID Quiz active\nFrog ID Quiz active\nohun, diagnosing and optimizing automatic sound event detection published\nbaRulho, quantifying degradation in animal acoustic signals published\nwarbleR, streamlining analysis of animal acoustic signals in R published\nRraven, connecting R and Raven published"
+    "text": "Software\n\nBird ID Quiz active\nSqueakID (USV detection app) active\nFrog ID Quiz active\nohun, diagnosing and optimizing automatic sound event detection published\nbaRulho, quantifying degradation in animal acoustic signals published\nwarbleR, streamlining analysis of animal acoustic signals in R published\nRraven, connecting R and Raven published"
   },
   {
     "objectID": "projects/budgie_vocal_convergence.html",
@@ -2699,7 +2699,7 @@
     "href": "projects/lbh_territoriality.html#more-in-long-billed-hermit",
     "title": "Weapons, body size and spatial memory in long-billed hermit territoriality",
     "section": "More in Long-billed hermit",
-    "text": "More in Long-billed hermit\n\nGenerating long-billed hermit songs active\nBirdsong cultural evolution through the fossilized birth-death process active\nLong-billed hermit song amplitude active\nResident body size rather than a dear enemy effect shapes agonistic encounters on a hummingbird lek writing\nSong type prevalence and degradation in long-billed hermits unknown\nVocal and visual learning in long-billed hermits published\nContext-dependent coordinated singing in lekking long-billed hermits published"
+    "text": "More in Long-billed hermit\n\nBirdsong cultural evolution through the fossilized birth-death process active\nGenerating long-billed hermit songs active\nLong-billed hermit song amplitude active\nResident body size rather than a dear enemy effect shapes agonistic encounters on a hummingbird lek writing\nSong type prevalence and degradation in long-billed hermits unknown\nVocal and visual learning in long-billed hermits published\nContext-dependent coordinated singing in lekking long-billed hermits published"
   },
   {
     "objectID": "projects/wren_duets.html",
@@ -2930,7 +2930,7 @@
     "href": "projects/barulho.html#more-in-software",
     "title": "baRulho, quantifying degradation in animal acoustic signals",
     "section": "More in Software",
-    "text": "More in Software\n\nSqueakID (USV detection app) active\nBird ID Quiz active\nFrog ID Quiz active\nohun, diagnosing and optimizing automatic sound event detection published\nwarbleR, streamlining analysis of animal acoustic signals in R published\nRraven, connecting R and Raven published"
+    "text": "More in Software\n\nBird ID Quiz active\nSqueakID (USV detection app) active\nFrog ID Quiz active\nohun, diagnosing and optimizing automatic sound event detection published\nwarbleR, streamlining analysis of animal acoustic signals in R published\nRraven, connecting R and Raven published"
   },
   {
     "objectID": "projects/capuchino_character_displacement.html",
@@ -2993,7 +2993,7 @@
     "href": "projects/budgie_foxp2.html",
     "title": "Budgerigar call analysis (FoxP2 experiment)",
     "section": "",
-    "text": "published · Parrots · last activity 2021-06-16 (no activity in 2+ years)"
+    "text": "published · Parrots · last activity unknown"
   },
   {
     "objectID": "projects/budgie_foxp2.html#question",
@@ -3028,14 +3028,14 @@
     "href": "projects/budgie_foxp2.html#links",
     "title": "Budgerigar call analysis (FoxP2 experiment)",
     "section": "Links",
-    "text": "Links\n\nGitHub repo"
+    "text": "Links\nNone yet."
   },
   {
     "objectID": "projects/budgie_foxp2.html#folders",
     "href": "projects/budgie_foxp2.html#folders",
     "title": "Budgerigar call analysis (FoxP2 experiment)",
     "section": "Folders",
-    "text": "Folders\n\n~/Dropbox/Projects/budgie_call_analysis"
+    "text": "Folders\n\n~/Dropbox/Projects/budgie_call_analysis (missing)"
   },
   {
     "objectID": "projects/budgie_foxp2.html#notes",
@@ -3385,7 +3385,7 @@
     "href": "projects/rfid_feeder.html#more-in-methods",
     "title": "An RFID-based smart feeder for hummingbirds",
     "section": "More in Methods",
-    "text": "More in Methods\n\nObtaining nature media with the R package suwo writing\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
+    "text": "More in Methods\n\nObtaining nature media with the R package suwo submitted\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
   },
   {
     "objectID": "projects/thyroptera_sex_response.html",
@@ -3623,7 +3623,7 @@
     "href": "projects/degradation_simulation.html#more-in-methods",
     "title": "Degradation simulation",
     "section": "More in Methods",
-    "text": "More in Methods\n\nObtaining nature media with the R package suwo writing\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
+    "text": "More in Methods\n\nObtaining nature media with the R package suwo submitted\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
   },
   {
     "objectID": "projects/lbh_coordinated_singing.html",
@@ -3679,7 +3679,7 @@
     "href": "projects/lbh_coordinated_singing.html#more-in-long-billed-hermit",
     "title": "Context-dependent coordinated singing in lekking long-billed hermits",
     "section": "More in Long-billed hermit",
-    "text": "More in Long-billed hermit\n\nGenerating long-billed hermit songs active\nBirdsong cultural evolution through the fossilized birth-death process active\nLong-billed hermit song amplitude active\nResident body size rather than a dear enemy effect shapes agonistic encounters on a hummingbird lek writing\nSong type prevalence and degradation in long-billed hermits unknown\nWeapons, body size and spatial memory in long-billed hermit territoriality published\nVocal and visual learning in long-billed hermits published"
+    "text": "More in Long-billed hermit\n\nBirdsong cultural evolution through the fossilized birth-death process active\nGenerating long-billed hermit songs active\nLong-billed hermit song amplitude active\nResident body size rather than a dear enemy effect shapes agonistic encounters on a hummingbird lek writing\nSong type prevalence and degradation in long-billed hermits unknown\nWeapons, body size and spatial memory in long-billed hermit territoriality published\nVocal and visual learning in long-billed hermits published"
   },
   {
     "objectID": "projects/songbird_harmony.html",
@@ -3903,7 +3903,7 @@
     "href": "projects/compression_noise.html#more-in-methods",
     "title": "Effect of sound file compression and background noise on acoustic measurements",
     "section": "More in Methods",
-    "text": "More in Methods\n\nObtaining nature media with the R package suwo writing\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nHow acoustic signals scale with individual body size published"
+    "text": "More in Methods\n\nObtaining nature media with the R package suwo submitted\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nHow acoustic signals scale with individual body size published"
   },
   {
     "objectID": "projects/emerald_glassfrog.html",
@@ -4015,7 +4015,7 @@
     "href": "projects/fine_structure_methods.html#more-in-methods",
     "title": "Waveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds",
     "section": "More in Methods",
-    "text": "More in Methods\n\nObtaining nature media with the R package suwo writing\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
+    "text": "More in Methods\n\nObtaining nature media with the R package suwo submitted\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
   },
   {
     "objectID": "projects/cape_parrot_dialects.html",
@@ -4127,7 +4127,7 @@
     "href": "projects/warbler.html#more-in-software",
     "title": "warbleR, streamlining analysis of animal acoustic signals in R",
     "section": "More in Software",
-    "text": "More in Software\n\nSqueakID (USV detection app) active\nBird ID Quiz active\nFrog ID Quiz active\nohun, diagnosing and optimizing automatic sound event detection published\nbaRulho, quantifying degradation in animal acoustic signals published\nRraven, connecting R and Raven published"
+    "text": "More in Software\n\nBird ID Quiz active\nSqueakID (USV detection app) active\nFrog ID Quiz active\nohun, diagnosing and optimizing automatic sound event detection published\nbaRulho, quantifying degradation in animal acoustic signals published\nRraven, connecting R and Raven published"
   },
   {
     "objectID": "projects/acoustic_scaling.html",
@@ -4183,7 +4183,7 @@
     "href": "projects/acoustic_scaling.html#more-in-methods",
     "title": "How acoustic signals scale with individual body size",
     "section": "More in Methods",
-    "text": "More in Methods\n\nObtaining nature media with the R package suwo writing\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published"
+    "text": "More in Methods\n\nObtaining nature media with the R package suwo submitted\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nPerformance of DAGs vs model selection unknown\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published"
   },
   {
     "objectID": "projects/l2_learning.html",
@@ -4351,7 +4351,7 @@
     "href": "projects/rraven.html#more-in-software",
     "title": "Rraven, connecting R and Raven",
     "section": "More in Software",
-    "text": "More in Software\n\nSqueakID (USV detection app) active\nBird ID Quiz active\nFrog ID Quiz active\nohun, diagnosing and optimizing automatic sound event detection published\nbaRulho, quantifying degradation in animal acoustic signals published\nwarbleR, streamlining analysis of animal acoustic signals in R published"
+    "text": "More in Software\n\nBird ID Quiz active\nSqueakID (USV detection app) active\nFrog ID Quiz active\nohun, diagnosing and optimizing automatic sound event detection published\nbaRulho, quantifying degradation in animal acoustic signals published\nwarbleR, streamlining analysis of animal acoustic signals in R published"
   },
   {
     "objectID": "projects/birdsong_music.html",
@@ -4519,7 +4519,7 @@
     "href": "projects/dag_vs_model_selection.html#more-in-methods",
     "title": "Performance of DAGs vs model selection",
     "section": "More in Methods",
-    "text": "More in Methods\n\nObtaining nature media with the R package suwo writing\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
+    "text": "More in Methods\n\nObtaining nature media with the R package suwo submitted\nWaveform-based acoustic analysis is sensitive to acoustic fine structure to a similar degree as birds under review\nReproducible tools for annotating and quantifying acoustic signals (proposal) proposal\nDegradation simulation unknown\nRFID-based wireless system for behavioral monitoring dormant\nAn RFID-based smart feeder for hummingbirds published\nThe role of conservation bioacoustics in achieving global biodiversity goals published\nBioacoustic fundamental frequency estimation, a cross-species dataset and deep learning baseline published\nA machine learning approach for classifying and quantifying acoustic diversity published\nComparative bioacoustics, a roadmap for quantifying and comparing animal sounds published\nEffect of sound file compression and background noise on acoustic measurements published\nHow acoustic signals scale with individual body size published"
   },
   {
     "objectID": "projects/effex.html",
@@ -4708,7 +4708,7 @@
     "href": "projects/suwo.html",
     "title": "Obtaining nature media with the R package suwo",
     "section": "",
-    "text": "writing · Methods · last activity 2026-11-25"
+    "text": "submitted · Methods · last activity 2026-12-25"
   },
   {
     "objectID": "projects/suwo.html#question",
@@ -4736,7 +4736,7 @@
     "href": "projects/suwo.html#next-steps",
     "title": "Obtaining nature media with the R package suwo",
     "section": "Next steps",
-    "text": "Next steps\n\nTBD"
+    "text": "Next steps\n\nResubmit to Methods in Ecology and Evolution (formatting changes ready)"
   },
   {
     "objectID": "projects/suwo.html#links",
@@ -4750,7 +4750,14 @@
     "href": "projects/suwo.html#folders",
     "title": "Obtaining nature media with the R package suwo",
     "section": "Folders",
-    "text": "Folders\n\n~/Dropbox/Projects/suwo_publication\n~/Dropbox/Projects/suwo_paper\n~/Dropbox/Projects/suwo_r_package_manuscript\n~/Dropbox/software/R_package_testing/suwo"
+    "text": "Folders\n\n~/Dropbox/Projects/suwo_publication\n~/Dropbox/Projects/suwo_paper\n~/Dropbox/software/R_package_testing/suwo"
+  },
+  {
+    "objectID": "projects/suwo.html#notes",
+    "href": "projects/suwo.html#notes",
+    "title": "Obtaining nature media with the R package suwo",
+    "section": "Notes",
+    "text": "Notes\nSubmitted to Methods in Ecology and Evolution (October 2026); returned for formatting changes before review."
   },
   {
     "objectID": "projects/suwo.html#more-in-methods",
@@ -5114,7 +5121,7 @@
     "href": "projects/lbh_songtype_degradation.html#more-in-long-billed-hermit",
     "title": "Song type prevalence and degradation in long-billed hermits",
     "section": "More in Long-billed hermit",
-    "text": "More in Long-billed hermit\n\nGenerating long-billed hermit songs active\nBirdsong cultural evolution through the fossilized birth-death process active\nLong-billed hermit song amplitude active\nResident body size rather than a dear enemy effect shapes agonistic encounters on a hummingbird lek writing\nWeapons, body size and spatial memory in long-billed hermit territoriality published\nVocal and visual learning in long-billed hermits published\nContext-dependent coordinated singing in lekking long-billed hermits published"
+    "text": "More in Long-billed hermit\n\nBirdsong cultural evolution through the fossilized birth-death process active\nGenerating long-billed hermit songs active\nLong-billed hermit song amplitude active\nResident body size rather than a dear enemy effect shapes agonistic encounters on a hummingbird lek writing\nWeapons, body size and spatial memory in long-billed hermit territoriality published\nVocal and visual learning in long-billed hermits published\nContext-dependent coordinated singing in lekking long-billed hermits published"
   },
   {
     "objectID": "publications.html",
