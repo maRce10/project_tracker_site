@@ -4,7 +4,7 @@
     "href": "needs-input.html",
     "title": "Needs input",
     "section": "",
-    "text": "Fields still marked TBD in projects.yml, unknown statuses, or folders that no longer exist.\n\nBird ID Quiz: next steps\nGenerating long-billed hermit songs: people\nSqueakID (USV detection app): people\nRoad noise and bird vocal activity in a tropical dry forest: people\nVocal character displacement in southern capuchinos: people, next steps\nCape parrot vocal dialects: people, next steps\nLong-billed hermit song amplitude: next steps\nAnthropogenic noise and song structure in Zonotrichia capensis: next steps\nSpatial variation in Vervain Hummingbird song: people\nEmerald glassfrog mating activity: question, data, people, next steps\nTemporal coordination of joint calling in water rails: next steps\nLeg condition and aversive stimuli modulate defensive behavior in Opiliones: next steps\nObtaining nature media with the R package suwo: people\nFamiliarity enhances coordination and efficiency in complex collective tasks: data\nHummingbird cognition evolution (OET proposal): question, people, next steps\nReproducible tools for annotating and quantifying acoustic signals (proposal): next steps\nHummingbird pose estimation: people, next steps\nOwl facial disc and vocal evolution: data, people, next steps, status\nSong type prevalence and degradation in long-billed hermits: people, next steps, status\nHeterospecific imitation in Phaeochroa cuvierii: question, data, people, next steps, status\nEarth Forest Fertilization Experiment (soils and litter): next steps, status\nBiology olympiad results analysis: people, next steps, status\nEvolution of parrot vocal repertoires: question, data, people, next steps, status\nBird song and second-language learning (UCREA): people, next steps, status\nPerformance of DAGs vs model selection: people, next steps, status\nComparative bird song evolution (Macaulay Library annotation): question, people, next steps, status\nCall degradation in Limnonectes palavanensis: question, data, people, next steps, status\nProyecto Tlaloc: question, people, next steps, status\nDegradation simulation: people, next steps, status\nCryptic species in Pseudasthenes: people, next steps, status\nEvolution of bat distress calls: question, people, next steps, status\nPhyllostomid call evolution: question, data, people, next steps, status\nOophaga call detection: people, next steps, status, folders\nHummingbird song evolution: next steps\nBat diversity in Brunca caves: people, next steps\nRFID-based wireless system for behavioral monitoring: people, next steps\naSCR: question, people\nHarmony in songbird song: question, people, next steps\nHummingbird song degradation: people, folders\nCurated rat USV training data set: people\nChronic stress and contact call plasticity in budgerigars: folders\nBudgerigar call analysis (FoxP2 experiment): folders"
+    "text": "Fields still marked TBD in projects.yml, unknown statuses, or folders that no longer exist.\n\nBird ID Quiz: next steps\nGenerating long-billed hermit songs: people\nSqueakID (USV detection app): people\nRoad noise and bird vocal activity in a tropical dry forest: people\nVocal character displacement in southern capuchinos: people, next steps\nCape parrot vocal dialects: people, next steps\nLong-billed hermit song amplitude: next steps\nAnthropogenic noise and song structure in Zonotrichia capensis: next steps\nSpatial variation in Vervain Hummingbird song: people\nEmerald glassfrog mating activity: question, data, people, next steps\nTemporal coordination of joint calling in water rails: next steps\nLeg condition and aversive stimuli modulate defensive behavior in Opiliones: next steps\nObtaining nature media with the R package suwo: people\nFamiliarity enhances coordination and efficiency in complex collective tasks: data\nHummingbird cognition evolution (OET proposal): question, people, next steps\nReproducible tools for annotating and quantifying acoustic signals (proposal): next steps\nHummingbird pose estimation: people, next steps\nOwl facial disc and vocal evolution: data, people, next steps, status\nSong type prevalence and degradation in long-billed hermits: people, next steps, status\nHeterospecific imitation in Phaeochroa cuvierii: question, data, people, next steps, status\nEarth Forest Fertilization Experiment (soils and litter): next steps, status\nBiology olympiad results analysis: people, next steps, status\nEvolution of parrot vocal repertoires: question, data, people, next steps, status\nBird song and second-language learning (UCREA): people, next steps, status\nPerformance of DAGs vs model selection: people, next steps, status\nComparative bird song evolution (Macaulay Library annotation): question, people, next steps, status\nCall degradation in Limnonectes palavanensis: question, data, people, next steps, status\nProyecto Tlaloc: question, people, next steps, status\nDegradation simulation: people, next steps, status\nCryptic species in Pseudasthenes: people, next steps, status\nEvolution of bat distress calls: question, people, next steps, status\nOophaga call detection: people, next steps, status\nPhyllostomid call evolution: question, data, people, next steps, status\nHummingbird song evolution: next steps\nHummingbird song degradation: people\nBat diversity in Brunca caves: people, next steps\nRFID-based wireless system for behavioral monitoring: people, next steps\naSCR: question, people\nHarmony in songbird song: question, people, next steps\nCurated rat USV training data set: people"
   },
   {
     "objectID": "projects/phyllostomid_calls.html",
@@ -921,7 +921,7 @@
     "href": "projects/budgie_stress.html",
     "title": "Chronic stress and contact call plasticity in budgerigars",
     "section": "",
-    "text": "published · Parrots · last activity 2021-06-18 (no activity in 2+ years)"
+    "text": "published · Parrots · last activity 2025-12-08"
   },
   {
     "objectID": "projects/budgie_stress.html#question",
@@ -956,14 +956,14 @@
     "href": "projects/budgie_stress.html#links",
     "title": "Chronic stress and contact call plasticity in budgerigars",
     "section": "Links",
-    "text": "Links\nNone yet."
+    "text": "Links\n\nGitHub repo"
   },
   {
     "objectID": "projects/budgie_stress.html#folders",
     "href": "projects/budgie_stress.html#folders",
     "title": "Chronic stress and contact call plasticity in budgerigars",
     "section": "Folders",
-    "text": "Folders\n\n~/Dropbox/Projects/budgie_inbre_stress_vocal_output (missing)\n~/Dropbox/Projects/budgie_inbre_stress2"
+    "text": "Folders\n\n~/Dropbox/Projects/budgie_inbre_stress_vocal_output (online only)\n~/Dropbox/Projects/budgie_inbre_stress2"
   },
   {
     "objectID": "projects/budgie_stress.html#more-in-parrots",
@@ -1033,7 +1033,7 @@
     "href": "projects/hummingbird_song_degradation.html",
     "title": "Hummingbird song degradation",
     "section": "",
-    "text": "dormant · Hummingbirds · last activity unknown"
+    "text": "dormant · Hummingbirds · last activity 2024-04-19 (no activity in 2+ years)"
   },
   {
     "objectID": "projects/hummingbird_song_degradation.html#question",
@@ -1068,14 +1068,14 @@
     "href": "projects/hummingbird_song_degradation.html#links",
     "title": "Hummingbird song degradation",
     "section": "Links",
-    "text": "Links\nNone yet."
+    "text": "Links\n\nGitHub repo"
   },
   {
     "objectID": "projects/hummingbird_song_degradation.html#folders",
     "href": "projects/hummingbird_song_degradation.html#folders",
     "title": "Hummingbird song degradation",
     "section": "Folders",
-    "text": "Folders\n\n~/Dropbox/Projects/hummingbird_song_degradation (missing)"
+    "text": "Folders\n\n~/Dropbox/Projects/hummingbird_song_degradation (online only)"
   },
   {
     "objectID": "projects/hummingbird_song_degradation.html#more-in-hummingbirds",
@@ -1376,7 +1376,7 @@
     "href": "projects/oophaga.html",
     "title": "Oophaga call detection",
     "section": "",
-    "text": "unknown · Frogs · last activity unknown"
+    "text": "unknown · Frogs · last activity 2023-02-19 (no activity in 2+ years)"
   },
   {
     "objectID": "projects/oophaga.html#question",
@@ -1418,7 +1418,7 @@
     "href": "projects/oophaga.html#folders",
     "title": "Oophaga call detection",
     "section": "Folders",
-    "text": "Folders\n\n~/Dropbox/Projects/oophaga (missing)"
+    "text": "Folders\n\n~/Dropbox/Projects/oophaga (online only)"
   },
   {
     "objectID": "projects/oophaga.html#more-in-frogs",
@@ -2993,7 +2993,7 @@
     "href": "projects/budgie_foxp2.html",
     "title": "Budgerigar call analysis (FoxP2 experiment)",
     "section": "",
-    "text": "published · Parrots · last activity unknown"
+    "text": "published · Parrots · last activity 2021-06-16 (no activity in 2+ years)"
   },
   {
     "objectID": "projects/budgie_foxp2.html#question",
@@ -3028,14 +3028,14 @@
     "href": "projects/budgie_foxp2.html#links",
     "title": "Budgerigar call analysis (FoxP2 experiment)",
     "section": "Links",
-    "text": "Links\nNone yet."
+    "text": "Links\n\nGitHub repo"
   },
   {
     "objectID": "projects/budgie_foxp2.html#folders",
     "href": "projects/budgie_foxp2.html#folders",
     "title": "Budgerigar call analysis (FoxP2 experiment)",
     "section": "Folders",
-    "text": "Folders\n\n~/Dropbox/Projects/budgie_call_analysis (missing)"
+    "text": "Folders\n\n~/Dropbox/Projects/budgie_call_analysis (online only)"
   },
   {
     "objectID": "projects/budgie_foxp2.html#notes",
